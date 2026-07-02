@@ -71,10 +71,10 @@ The school should draw its cereal rotation from **Cluster 1 and Cluster 2**, off
 ##  Repository Structure
 
 ```
-├── Hierarchical_clustering_Breakfast_cereals.ipynb   # Main analysis notebook
-├── README.md                                         # Project documentation
+├── Hierarchical_clustering_Breakfast_cereals.ipynb
+├── README.md                                        
 └── data/
-    └── Cereals.csv                                   # Dataset (add if sharing publicly)
+    └── Cereals.csv                                
 ```
 
 ---
